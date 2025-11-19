@@ -1,7 +1,7 @@
 [package]
 name = "gabe_gui"
 version = "0.1.0"
-authors = ["Joe Thill <rocketlobster42@gmail.com>"]
+authors = ["Joe Thill <contact@rocketlobster.dev>"]
 edition = "2021"
 rust-version = "1.65"
 license = "MIT OR Apache-2.0"
